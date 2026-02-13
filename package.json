@@ -1,0 +1,36 @@
+{
+  "name": "gulp-startup-template",
+  "version": "1.0.0",
+  "description": "HTML5 Startup Template with Gulp, TailwindCSS, and Vanilla JS",
+  "main": "gulpfile.js",
+  "type": "module",
+  "scripts": {
+    "dev": "gulp",
+    "build": "cross-env NODE_ENV=production gulp build"
+  },
+  "keywords": [
+    "gulp",
+    "tailwindcss",
+    "html5",
+    "template",
+    "startup"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "browser-sync": "^3.0.2",
+    "cross-env": "^10.1.0",
+    "cssnano": "^7.0.1",
+    "del": "^8.0.1",
+    "gulp": "^5.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-file-include": "^2.3.0",
+    "gulp-imagemin": "^9.1.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-terser": "^2.1.0",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3"
+  }
+}
